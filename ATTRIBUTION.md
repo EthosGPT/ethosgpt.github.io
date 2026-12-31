@@ -18,3 +18,15 @@
 | Desktop and mobile banners | Natural Earth land polygons | Public domain | Same base; original labels and conceptual dialogue markers |
 | Website cultural map | Natural Earth land polygons | Public domain | Same base; original conceptual dialogue markers |
 | Interactive map questions | None | Original conceptual prompts; no dataset | Questions are not assigned to cultures or geographic locations |
+
+
+## 3D globe and design inspiration | 三维地球与设计参考
+
+The WebGL globe is original JavaScript/GLSL and uses an equirectangular land-mask SVG derived from the same Natural Earth public-domain 1:110m land polygons, including Antarctica in the 3D texture. No political boundaries, external 3D model, texture pack, font binary, icon library or third-party animation code are distributed. The map's lighting and animation are conceptual design elements. The 2D map is retained for accessibility and device compatibility.
+
+Design references only (no artwork, code, data, screenshots, brands, or specific layouts reproduced):
+- [Language Explorer — 2026 Webby Awards recognition](https://winners.webbyawards.com/2026/websites-and-mobile-sites/features-design/best-visual-design-aesthetic/364609/language-explorer) and [Hook design case study](https://byhook.com/activity/hook-celebrates-three-webby-wins-for-site-design): a globe can make global diversity approachable through exploration.
+- [Planet Earth: Habitat Explorer — Powster case study](https://powster.com/case-study/planet-earth-habitat-explorer/): geographic immersion through a WebGL globe.
+- [Awwwards mobile excellence guidance](https://www.awwwards.com/mobile-excellence-guidelines.pdf): clarity, responsiveness, and mobile performance.
+
+设计参考仅限交互理念、动效原则与可用性。未复制任何获奖作品的代码、图片、模型或标识，不暗示合作、授权或获奖。三维纹理仍源于 Natural Earth 的公共领域地理底图；原始 WebGL 实现无需第三方库，二维版本作为可访问的备用模式。
