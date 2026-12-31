@@ -52,10 +52,12 @@ The layer uses eight historical, project-defined category labels inspired by the
 | Historical region | Local example / 本土案例 | Source / 来源 |
 |---|---|---|
 | African-Islamic | Engraved metal (Algeria) / 金属雕刻（阿尔及利亚） | [UNESCO · Metal engraving](https://ich.unesco.org/en/RL/arts-skills-and-practices-associated-with-engraving-on-metals-gold-silver-and-copper-01951) |
-| Confucian | Brush calligraphy (China) / 毛笔书法（中国） | [UNESCO · Chinese calligraphy](https://ich.unesco.org/en/RL/meshrep-00216) |
+| Confucian | Brush calligraphy (China) / 毛笔书法（中国） | [UNESCO · Chinese calligraphy](https://ich.unesco.org/en/RL/chinese-calligraphy-00216) |
 | Latin America | Taquile weaving (Peru) / 塔基莱纺织（秘鲁） | [UNESCO · Taquile textile art](https://ich.unesco.org/en/RL/textile-art-of-taquile-00166) |
 | Catholic Europe | Glass bead craft (Italy & France) / 玻璃珠工艺（意大利与法国） | [UNESCO · Art of glass beads](https://ich.unesco.org/en/RL/art-of-glass-beads-01591) |
 | English-Speaking | Jazz tradition (United States) / 爵士乐传统（美国） | [Smithsonian · Jazz](https://music.si.edu/story/jazz) |
 | Orthodox Europe | Altiță embroidery (Romania & Moldova) / 肩部刺绣（罗马尼亚与摩尔多瓦） | [UNESCO · Altiță embroidery](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-alti-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861) |
 | Protestant Europe | Windmill craft (Netherlands) / 风车工艺（荷兰） | [UNESCO · Miller’s craft](https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265) |
-| West & South Asia | Batik wax-resist craft (Indonesia) / 巴迪克蜡染（印度尼西亚） | [UNESCO · Indonesian batik](https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170) |
+| West & South Asia | Batik wax-resist craft (Indonesia, Southeast Asia) / 巴迪克蜡染（印度尼西亚，东南亚） | [UNESCO · Indonesian batik](https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170) |
+
+The interactive arts gallery repeats the same eight original glyphs as navigation controls (not additional geospatial markers). Indonesia is geographically in Southeast Asia; its historical grouping in the separate culture classification comes from the earlier project taxonomy and does not indicate geography.
