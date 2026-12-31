@@ -41,3 +41,21 @@ The layer uses eight historical, project-defined category labels inspired by the
 - WVS [data use terms](https://www.worldvaluessurvey.org/AJDocumentationSmpl.jsp?CndWAVE=-1&INID=&SAID=-1) prohibit redistributing original survey datasets. No respondent-level data, survey scores, or original WVS figure are embedded or redistributed here. Only selected existing project labels and open geographic label points are visualized. Colors and numbers are purely categorical (not rank, score, or value judgments). The original map is a value-space similarity framework rather than a political/geographic taxonomy; cultural diversity within and across societies is not captured by one label.
 
 中文说明：八类名称源自既有项目采用的 Inglehart–Welzel 文化地图框架；仅显示两个公开历史版本中分类一致的33个示例地理标记，并非完整、现时或官方国家文化分类。资料之间存在分类差异，因此不将未经核实的标签铺满地理地图。坐标采用 Natural Earth 公共领域的地图标注点，不代表调查地点。未转载 WVS 原始数据、指数数值或原图。颜色及数字仅是分类识别，不构成排序或价值判断，不代表个体价值观，也不表达领土主张。
+
+
+## Cultural arts layer | 文化艺术图层
+
+**Acknowledgments & rights.** With gratitude to the communities and practitioners sustaining these living traditions, UNESCO's Intangible Cultural Heritage programme and the Smithsonian Institution for documenting cultural heritage. The eight selectable glyphs are original, generic SVG illustrations inspired by the descriptions below; they are NOT official emblems, totems, reproductions of heritage objects, or representative symbols of an entire cultural region. No third-party photos, logos, audio, footage, source artwork, costumes, sacred motifs, or dataset scores are copied. Source pages are linked for reading; their respective rights and terms remain applicable. No endorsement is implied. Coordinates are approximate geographic anchors from the previously documented Natural Earth label points, not actual locations of practitioners or sites.
+
+**致谢与权利说明。** 感谢传承这些技艺与艺术的本土社群及实践者，并感谢联合国教科文组织非遗项目与 Smithsonian 对文化遗产的记录。以下八项仅为有出处的具体传统案例，图标为原创通用矢量意象，不是官方图腾、区域文化代表或原始非遗图案。不转载第三方图片、音视频、标志或原始作品，不暗示相关机构认可。各来源的权利与使用条款独立适用。
+
+| Historical region | Local example / 本土案例 | Source / 来源 |
+|---|---|---|
+| African-Islamic | Engraved metal (Algeria) / 金属雕刻（阿尔及利亚） | [UNESCO · Metal engraving](https://ich.unesco.org/en/RL/arts-skills-and-practices-associated-with-engraving-on-metals-gold-silver-and-copper-01951) |
+| Confucian | Brush calligraphy (China) / 毛笔书法（中国） | [UNESCO · Chinese calligraphy](https://ich.unesco.org/en/RL/meshrep-00216) |
+| Latin America | Taquile weaving (Peru) / 塔基莱纺织（秘鲁） | [UNESCO · Taquile textile art](https://ich.unesco.org/en/RL/textile-art-of-taquile-00166) |
+| Catholic Europe | Glass bead craft (Italy & France) / 玻璃珠工艺（意大利与法国） | [UNESCO · Art of glass beads](https://ich.unesco.org/en/RL/art-of-glass-beads-01591) |
+| English-Speaking | Jazz tradition (United States) / 爵士乐传统（美国） | [Smithsonian · Jazz](https://music.si.edu/story/jazz) |
+| Orthodox Europe | Altiță embroidery (Romania & Moldova) / 肩部刺绣（罗马尼亚与摩尔多瓦） | [UNESCO · Altiță embroidery](https://ich.unesco.org/en/RL/the-art-of-the-traditional-blouse-with-embroidery-on-the-shoulder-alti-an-element-of-cultural-identity-in-romania-and-the-republic-of-moldova-01861) |
+| Protestant Europe | Windmill craft (Netherlands) / 风车工艺（荷兰） | [UNESCO · Miller’s craft](https://ich.unesco.org/en/RL/craft-of-the-miller-operating-windmills-and-watermills-01265) |
+| West & South Asia | Batik wax-resist craft (Indonesia) / 巴迪克蜡染（印度尼西亚） | [UNESCO · Indonesian batik](https://ich.unesco.org/en/RL/batik-of-indonesia-a-living-tradition-00170) |
