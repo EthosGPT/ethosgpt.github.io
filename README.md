@@ -9,3 +9,5 @@ An original, responsive WebGL experience featuring an interactive 3D globe, gent
 - [Graphics and Reuse Notices](ATTRIBUTION.md) — map source, reuse terms and design references.
 
 No external JavaScript libraries, trackers, personal plans or unpublished research.
+
+The optional eight-region layer displays 33 selected concordant examples from historical public project classifications. See attribution for sources, limitations and WVS data-use terms.
