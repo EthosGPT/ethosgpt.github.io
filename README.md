@@ -9,3 +9,7 @@ A bilingual, responsive static research homepage. No external scripts, trackers,
 - The budget slider is a fictional educational illustration, not observed human values or model output.
 
 GitHub Pages deployment: Settings → Pages → Deploy from a branch → main / (root). The repository's visibility and Pages availability must be reviewed by the organization owner before enabling public access.
+
+## Graphics and Reuse Notices | 图形与再使用声明
+
+Made with [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) (public-domain land data). Original EthosGPT graphics and illustrative markers. See the [complete source and reuse register](ATTRIBUTION.md) for source version, adaptations and rights scope.
