@@ -30,3 +30,14 @@ Design references only (no artwork, code, data, screenshots, brands, or specific
 - [Awwwards mobile excellence guidance](https://www.awwwards.com/mobile-excellence-guidelines.pdf): clarity, responsiveness, and mobile performance.
 
 设计参考仅限交互理念、动效原则与可用性。未复制任何获奖作品的代码、图片、模型或标识，不暗示合作、授权或获奖。三维纹理仍源于 Natural Earth 的公共领域地理底图；原始 WebGL 实现无需第三方库，二维版本作为可访问的备用模式。
+
+
+## Eight cultural regions layer | 八大文化区域图层
+
+The layer uses eight historical, project-defined category labels inspired by the Inglehart–Welzel cultural-map framework. It presents **33 selected concordant geographic examples**, not a comprehensive classification. Names/group assignments were checked against both public EthosGPT source tables: [source A](https://github.com/sunshineluyao/EthosGPT/blob/d9d15ab588a8159f0913de5e656d8f9d76bef05a/data/indices.csv) (Git blob `66aae5906323e5ea90e566b674289be84a19cf30`) and [source B](https://github.com/sunshineluyao/culture-indices-map/blob/a27783eaf06e5afc69a03143668cabbe8759db8d/data/updated_merged_data.csv) (Git blob `2e8e60cacc7f548a62e6c6bde242e6c3bfb96bdd`). Only examples with agreeing labels were chosen. The tables are not identical and their category labels are not asserted to be the definitive official WVS grouping.
+
+- Geographic marker coordinates: Natural Earth [1:110m Admin 0 Countries](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson), Git blob `1e6ab74c7042f97013be69ceec798be8e1aff27d` (public domain). Only label points are used; no political boundary layer is drawn. These label points are approximate geographic anchors, not survey sites.
+- Original framework: Inglehart, R. & Welzel, C. (2005), *Modernization, Cultural Change, and Democracy: The Human Development Sequence*. Cambridge University Press. [WVS overview](https://worldvaluessurvey.org/WVSContents.jsp?CMSID=Findings).
+- WVS [data use terms](https://www.worldvaluessurvey.org/AJDocumentationSmpl.jsp?CndWAVE=-1&INID=&SAID=-1) prohibit redistributing original survey datasets. No respondent-level data, survey scores, or original WVS figure are embedded or redistributed here. Only selected existing project labels and open geographic label points are visualized. Colors and numbers are purely categorical (not rank, score, or value judgments). The original map is a value-space similarity framework rather than a political/geographic taxonomy; cultural diversity within and across societies is not captured by one label.
+
+中文说明：八类名称源自既有项目采用的 Inglehart–Welzel 文化地图框架；仅显示两个公开历史版本中分类一致的33个示例地理标记，并非完整、现时或官方国家文化分类。资料之间存在分类差异，因此不将未经核实的标签铺满地理地图。坐标采用 Natural Earth 公共领域的地图标注点，不代表调查地点。未转载 WVS 原始数据、指数数值或原图。颜色及数字仅是分类识别，不构成排序或价值判断，不代表个体价值观，也不表达领土主张。
